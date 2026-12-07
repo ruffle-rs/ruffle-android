@@ -28,8 +28,9 @@ jni = "0.22.4"
 # Keep it semver-compatible with the version reqwest uses, so they share a copy.
 rustls-platform-verifier = "0.7.1"
 # ruffle_frontend_utils' `rustls-tls` doesn't include a crypto provider for reqwest,
-# so we have to install one. Using `ring`, because `aws-lc-rs` needs CMake to build.
-rustls = { version = "0.23.45", default-features = false, features = ["ring", "std"] }
+# so we have to install one. `aws-lc-rs` supports all of our target architectures, and
+# only needs the C compiler from the NDK to build for them, not CMake.
+rustls = { version = "0.23.45", default-features = false, features = ["aws-lc-rs", "std"] }
 ndk = { version = "0.9.0", features = ["audio"] }
 
 # Have to follow Ruffle with this.
