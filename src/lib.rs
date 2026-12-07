@@ -783,6 +783,6 @@ fn get_view_size(app: &AndroidApp) -> Result<(i32, i32), Box<dyn std::error::Err
 fn android_main(app: AndroidApp) {
     log::info!("Starting android_main...");
     // Must happen before any reqwest client is built (e.g. by the navigator backend).
-    let _ = rustls::crypto::ring::default_provider().install_default();
+    let _ = rustls::crypto::aws_lc_rs::default_provider().install_default();
     run(app);
 }
