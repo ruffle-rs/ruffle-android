@@ -25,8 +25,8 @@ android {
         applicationId = "rs.ruffle"
         minSdk = 26
         targetSdk = 37
-        versionCode = 261214
-        versionName = "0.261214"
+        versionCode = 261223
+        versionName = "0.261223"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
